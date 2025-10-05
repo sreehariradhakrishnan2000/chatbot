@@ -1,0 +1,21 @@
+# TODO
+
+- [x] Create README.md
+- [x] Create backend/ and frontend/ directories
+- [x] Initialize npm in backend and install express axios cors dotenv
+- [x] Create .env in backend
+- [x] Create server.js for MVP
+- [x] Create server-rag.js
+- [x] Install Angular CLI globally
+- [ ] Run ng new chatbot-frontend in frontend/ (running, waiting for SSR prompt)
+- [ ] Install npm in frontend/chatbot-frontend
+- [x] Implement chat.service.ts
+- [x] Implement chat.component.ts
+- [x] Implement chat.component.html
+- [x] Implement chat.component.css
+- [x] Create proxy.conf.json
+- [ ] Test MVP by running backend and frontend
+- [ ] Add conversation memory
+- [ ] Add security
+- [ ] Git commit
+- [ ] Deploy
