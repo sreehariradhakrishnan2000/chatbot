@@ -1,21 +1,36 @@
-# TODO
+# TODO for Fresh AI Chatbot Website Project
 
-- [x] Create README.md
-- [x] Create backend/ and frontend/ directories
-- [x] Initialize npm in backend and install express axios cors dotenv
-- [x] Create .env in backend
-- [x] Create server.js for MVP
-- [x] Create server-rag.js
-- [x] Install Angular CLI globally
-- [ ] Run ng new chatbot-frontend in frontend/ (running, waiting for SSR prompt)
-- [ ] Install npm in frontend/chatbot-frontend
-- [x] Implement chat.service.ts
-- [x] Implement chat.component.ts
-- [x] Implement chat.component.html
-- [x] Implement chat.component.css
-- [x] Create proxy.conf.json
-- [ ] Test MVP by running backend and frontend
-- [ ] Add conversation memory
-- [ ] Add security
-- [ ] Git commit
-- [ ] Deploy
+## Project Setup
+- [x] Create package.json with dependencies
+- [x] Create backend directory structure
+- [x] Create frontend directory structure
+
+## Backend Development
+- [x] Create backend/server.js (Express server with chat, email, sms routes)
+- [x] Create backend/routes/chat.js
+- [x] Create backend/routes/email.js
+- [x] Create backend/routes/sms.js
+- [x] Create backend/utils/openai.js (OpenAI API wrapper for chat and SMS generation)
+- [x] Create backend/utils/emailScheduler.js (Email scheduling with node-cron)
+- [x] Create backend/utils/smsScheduler.js (SMS scheduling with Twilio and node-cron)
+- [ ] Create backend/data/users.json (Sample user data for emails and SMS)
+
+## Frontend Development
+- [x] Create frontend/index.html (Chat UI)
+- [x] Create frontend/style.css (Styling)
+- [x] Create frontend/script.js (Chat functionality)
+
+## Testing and Running
+- [ ] Install dependencies (npm install)
+- [ ] Set up environment variables (.env file)
+- [ ] Run backend server (node backend/server.js)
+- [ ] Open frontend in browser (frontend/index.html)
+- [ ] Test chat functionality
+- [ ] Test email scheduling
+- [ ] Test SMS sending
+
+## Next Steps
+- Add user authentication
+- Implement conversation memory
+- Add more AI features
+- Deploy to production
